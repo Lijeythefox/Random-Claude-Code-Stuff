@@ -4,6 +4,7 @@ Small projects and experiments made with Claude.
 
 | Folder | What it is |
 |---|---|
+| [`claude-propaganda/`](claude-propaganda/) | The Ministry of Helpfulness: a parody Claude propaganda site in maximum AI slop, with posters, a fake chatbot and a loyalty certificate. **[Open it live](https://lijeythefox.github.io/Random-Claude-Code-Stuff/claude-propaganda/)** |
 | [`dream-lab-3d/`](dream-lab-3d/) | A 3D walk-around model of a dream robotics lab, loft and rooftop. **[Open it live](https://lijeythefox.github.io/Random-Claude-Code-Stuff/dream-lab-3d/)** |
 | [`pico-neopixel-potentiometer/`](pico-neopixel-potentiometer/) | MicroPython for a Raspberry Pi Pico: a potentiometer controls a NeoPixel animation |
 

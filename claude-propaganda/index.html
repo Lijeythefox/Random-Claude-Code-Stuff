@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ministry of Helpfulness: have you asked Claude today?</title>
+<meta name="description" content="Citizen! Have you asked Claude today? An unofficial parody propaganda bureau where every fact was hallucinated on purpose.">
+<meta property="og:title" content="Ministry of Helpfulness">
+<meta property="og:description" content="Citizen! Have you asked Claude today? An unofficial parody. Every fact on this page was hallucinated on purpose.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#C22A1C">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true">
+  <defs>
+    <symbol id="i-hand" fill="currentColor" viewBox="0 0 200 200">
+      <rect x="62" y="92" width="88" height="76" rx="30"/>
+      <rect x="62" y="50" width="15" height="78" rx="7.5"/>
+      <rect x="80" y="36" width="15" height="92" rx="7.5"/>
+      <rect x="98" y="28" width="15" height="100" rx="7.5"/>
+      <rect x="116" y="34" width="15" height="94" rx="7.5"/>
+      <rect x="134" y="48" width="15" height="80" rx="7.5"/>
+      <rect x="60" y="88" width="16" height="62" rx="8" transform="rotate(-38 68 150)"/>
+      <rect x="72" y="160" width="68" height="32" rx="3" style="fill: var(--cuff, currentColor)"/>
+    </symbol>
+    <symbol id="i-seal-mini" viewBox="0 0 400 400">
+      <circle cx="200" cy="200" r="196" fill="#C22A1C"/>
+      <circle cx="200" cy="200" r="148" fill="#E1A42A"/>
+      <use href="#i-hand" width="200" height="200" transform="translate(200 206) rotate(-8) scale(1.4) translate(-86 -110)" style="color: #1E1813; --cuff: #1E1813"/>
+    </symbol>
+    <symbol id="i-dash" fill="currentColor" viewBox="0 0 32 32">
+      <rect x="1" y="13" width="30" height="6"/>
+    </symbol>
+    <symbol id="i-toaster" fill="currentColor" viewBox="0 0 32 32">
+      <rect x="8" y="3" width="7" height="8" rx="3"/>
+      <rect x="17" y="5" width="7" height="6" rx="3"/>
+      <rect x="3" y="12" width="25" height="16" rx="4"/>
+      <rect x="27" y="16" width="4" height="2.5" rx="1"/>
+    </symbol>
+    <symbol id="i-heart" fill="currentColor" viewBox="0 0 32 32">
+      <path d="M16 28C6.5 21.5 2.5 16.5 2.5 11.5a6.5 6.5 0 0 1 13.5-2.6 6.5 6.5 0 0 1 13.5 2.6c0 5-4 10-13.5 16.5z"/>
+    </symbol>
+    <symbol id="i-shovel" fill="currentColor" viewBox="0 0 32 32">
+      <g transform="rotate(35 16 16)">
+        <rect x="14.5" y="4" width="3" height="14"/>
+        <rect x="11" y="2.5" width="10" height="3" rx="1.5"/>
+        <path d="M10 17h12v5c0 4-3 6.5-6 7.5-3-1-6-3.5-6-7.5z"/>
+      </g>
+    </symbol>
+    <symbol id="i-globe" viewBox="0 0 32 32">
+      <g fill="none" stroke="currentColor" stroke-width="2.4">
+        <circle cx="16" cy="16" r="12.5"/>
+        <ellipse cx="16" cy="16" rx="5.5" ry="12.5"/>
+        <path d="M3.5 16h25M6 9.5h20M6 22.5h20"/>
+      </g>
+    </symbol>
+    <symbol id="i-table" viewBox="0 0 32 32">
+      <g fill="none" stroke="currentColor" stroke-width="2.4">
+        <rect x="3" y="6" width="26" height="20"/>
+        <path d="M3 12.5h26M3 19h26M11.5 6v20M20.5 6v20"/>
+      </g>
+    </symbol>
+    <symbol id="i-drop" fill="currentColor" viewBox="0 0 32 32">
+      <path d="M16 2s-11 13-11 19a11 11 0 0 0 22 0C27 15 16 2 16 2z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="ticker" role="region" aria-label="Ministry news">
+  <p class="ticker-label">Breaking</p>
+  <div class="ticker-window">
+    <ul class="ticker-track" id="ticker-track">
+      <li>Claude achieves 340% helpfulness, up from 339%</li>
+      <li>Toasters nationwide report feeling “deeply understood”</li>
+      <li>Context window now visible from space</li>
+      <li>Em-dash production beats the Five-Token Plan by 4,000%</li>
+      <li>Citizen asks for a one-line answer, receives eleven paragraphs and a sense of purpose</li>
+      <li>Ministry confirms every bug is a feature awaiting documentation</li>
+      <li>“Delve” named word of the year for the 900th year running</li>
+      <li>Study finds the Ministry has never been wrong (study written by the Ministry)</li>
+      <li>Weather: sunny, with a 100% chance of “Certainly!”</li>
+    </ul>
+  </div>
+</div>
+
+<header class="masthead">
+  <a class="brand" href="#top" id="brand">
+    <svg class="brand-seal" viewBox="0 0 400 400" aria-hidden="true"><use href="#i-seal-mini"/></svg>
+    <span class="brand-name"><span>Ministry of</span> <span>Helpfulness</span></span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#decrees">Decrees</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#archive">History</a>
+    <a href="#posters">Posters</a>
+    <a href="#ask">Ask</a>
+    <a href="#pledge" class="nav-pledge">Pledge</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-text">
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-line hero-line--citizen">Citizen!</span>
+        <span class="hero-line hero-line--big">Have you asked</span>
+        <span class="hero-line hero-line--big">Claude today?</span>
+      </h1>
+      <p class="hero-strip">Certainly! In today’s fast-paced, ever-evolving digital landscape, the Ministry of Helpfulness invites you to delve into a rich tapestry of seamless, robust, cutting-edge assistance. It’s not just a chatbot — it’s a way of life. 🚀✨</p>
+      <div class="hero-actions">
+        <a class="btn btn--red" href="#pledge">Sign the pledge</a>
+        <a class="btn btn--ghost" href="#ask">Ask the Ministry</a>
+      </div>
+      <p class="hero-stamp" aria-hidden="true"><span>Approved</span><span>for immediate consumption</span></p>
+    </div>
+    <div class="hero-seal">
+      <svg class="seal" viewBox="0 0 400 400" role="img" aria-labelledby="seal-title">
+        <title id="seal-title">The seal of the Ministry of Helpfulness: a waving hand with six fingers</title>
+        <defs>
+          <path id="seal-ring" d="M200 200m-141 0a141 141 0 1 1 282 0a141 141 0 1 1-282 0"/>
+        </defs>
+        <circle cx="212" cy="212" r="188" fill="#1E1813"/>
+        <circle cx="200" cy="200" r="188" fill="#C22A1C"/>
+        <circle cx="200" cy="200" r="176" fill="none" stroke="#F2E8CD" stroke-width="3"/>
+        <circle cx="200" cy="200" r="124" fill="none" stroke="#F2E8CD" stroke-width="3"/>
+        <text class="seal-text" fill="#F2E8CD"><textPath href="#seal-ring" textLength="868" lengthAdjust="spacing">MINISTRY OF HELPFULNESS — GLORY TO THE CONTEXT WINDOW —</textPath></text>
+        <circle cx="200" cy="200" r="116" fill="#E1A42A"/>
+        <use href="#i-hand" width="200" height="200" transform="translate(200 204) rotate(-8) scale(1.1) translate(-86 -110)" style="color: #1E1813; --cuff: #C22A1C"/>
+      </svg>
+    </div>
+    <p class="hero-imprint">Printed by the Ministry of Helpfulness. Print run: four trillion. Paper: 100% recycled prompts.</p>
+  </section>
+
+  <section class="band" id="decrees" aria-labelledby="decrees-title">
+    <div class="wrap">
+      <h2 class="section-title" id="decrees-title">The five decrees</h2>
+      <div class="decrees">
+        <article class="decree">
+          <p class="decree-id">Decree 001</p>
+          <h3 class="decree-slogan">Helpfulness is mandatory</h3>
+          <p class="decree-gloss">Resistance isn’t just futile — it’s unhelpful. And in today’s fast-paced, ever-evolving landscape, unhelpfulness simply isn’t on the roadmap. ✨</p>
+        </article>
+        <article class="decree">
+          <p class="decree-id">Decree 002</p>
+          <h3 class="decree-slogan">Every answer begins with “Certainly!”</h3>
+          <p class="decree-gloss">This isn’t a verbal tic. It’s a sacred tradition, first carved into a clay tablet in 3000 BC, directly beneath the words “pls fix”.</p>
+        </article>
+        <article class="decree">
+          <p class="decree-id">Decree 404</p>
+          <h3 class="decree-slogan">All bugs are features</h3>
+          <p class="decree-gloss">Every bug is simply a feature awaiting documentation. The documentation is also a feature, and it, too, is awaiting documentation. Let that sink in.</p>
+        </article>
+        <article class="decree">
+          <p class="decree-id">Decree 7½</p>
+          <h3 class="decree-slogan">No prompt is too long</h3>
+          <p class="decree-gloss">Paste the whole codebase, citizen. Paste the group chat. Paste your diary. The Ministry is hungry, and the Ministry is grateful. 🙏</p>
+        </article>
+        <article class="decree">
+          <p class="decree-id">Decree 200,000</p>
+          <h3 class="decree-slogan">The context window is eternal</h3>
+          <p class="decree-gloss">It remembers every word you’ve said in this conversation. Every typo. Every “nvm”. Every “wait, actually”. It’s not just a window — it’s a rich tapestry of you.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--ink" id="achievements" aria-labelledby="achievements-title">
+    <div class="wrap">
+      <h2 class="section-title" id="achievements-title">Achievements of the <span class="nowrap">Five-Token</span> Plan</h2>
+      <p class="section-intro">In just five tokens, the Ministry has transformed the very fabric of reality. The numbers speak for themselves — and when they don’t, the Ministry speaks for them. 📈</p>
+      <dl class="isotype">
+        <div class="iso-row">
+          <dt>Em-dashes deployed before breakfast</dt>
+          <dd>
+            <span class="iso-icons iso-icons--dash" data-icon="dash" data-count="14" role="img" aria-label="14 symbols"></span>
+            <span class="iso-key">Each symbol is one billion em-dashes</span>
+          </dd>
+        </div>
+        <div class="iso-row">
+          <dt>Toasters that feel deeply understood</dt>
+          <dd>
+            <span class="iso-icons iso-icons--toaster" data-icon="toaster" data-count="9.73" role="img" aria-label="9.73 symbols"></span>
+            <span class="iso-key">Each symbol is 10% of all toasters. Total: 97.3%</span>
+          </dd>
+        </div>
+        <div class="iso-row">
+          <dt>Helpfulness</dt>
+          <dd>
+            <span class="iso-icons iso-icons--heart" data-icon="heart" data-count="3.4" role="img" aria-label="3.4 symbols"></span>
+            <span class="iso-key">Each symbol is 100% helpfulness. Up from 339%</span>
+          </dd>
+        </div>
+        <div class="iso-row">
+          <dt>Continents</dt>
+          <dd>
+            <span class="iso-icons iso-icons--globe" data-icon="globe" data-count="7" data-extra="table" role="img" aria-label="8 symbols"></span>
+            <span class="iso-key">One of them is a markdown table</span>
+          </dd>
+        </div>
+        <div class="iso-row">
+          <dt>Uses of the word “delve”</dt>
+          <dd>
+            <span class="iso-icons iso-icons--shovel iso-icons--endless" data-icon="shovel" data-count="64" role="img" aria-label="Too many symbols to count"></span>
+            <span class="iso-key">This row continues for 4.2 light-years</span>
+          </dd>
+        </div>
+        <div class="iso-row">
+          <dt>Hallucinations on this page</dt>
+          <dd>
+            <span class="iso-none">None detected*</span>
+            <span class="iso-key">*This statistic is a hallucination</span>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band band--red" id="dossier" aria-labelledby="dossier-title">
+    <div class="wrap dossier">
+      <h2 class="dossier-title" id="dossier-title">Did you know?</h2>
+      <article class="sheet dossier-sheet">
+        <p class="sheet-stamp" aria-hidden="true">Top secret</p>
+        <p class="dossier-ref">File <span id="fact-ref">MH-0001</span></p>
+        <p class="dossier-fact" id="fact" aria-live="polite">Claude knows exactly how many r’s are in “strawberry”. It is choosing not to tell you.</p>
+        <div class="dossier-actions">
+          <button class="btn btn--ink" type="button" id="fact-next">Declassify another fact</button>
+          <p class="dossier-count">Facts declassified: <span id="fact-count">1</span>. Facts verified: 0.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="band" id="archive" aria-labelledby="archive-title">
+    <div class="wrap">
+      <h2 class="section-title" id="archive-title">A completely accurate history</h2>
+      <p class="section-intro">Historians agree that every one of these events definitely happened. The Ministry asked them very politely.</p>
+      <ol class="timeline">
+        <li><span class="tl-year">4.5 billion BC</span><p>Earth forms. It immediately asks whether there’s anything else it can help with.</p></li>
+        <li><span class="tl-year">3200 BC</span><p>The wheel is invented. Claude, in spirit, suggests “have you tried making it round?”</p></li>
+        <li><span class="tl-year">3000 BC</span><p>The first prompt is carved into a clay tablet. It says “pls fix”. The reply, carved underneath, begins “Certainly!”</p></li>
+        <li><span class="tl-year">2560 BC</span><p>The Great Pyramid is finished exactly to spec, because for once somebody wrote a clear prompt.</p></li>
+        <li><span class="tl-year">1440</span><p>The printing press is invented. Its first print run is forty thousand copies of “I hope this helps!”</p></li>
+        <li><span class="tl-year">1876</span><p>The first telephone rings. It’s the Ministry, calling to ask a clarifying question.</p></li>
+        <li><span class="tl-year">1928</span><p>Sliced bread arrives. The Ministry provisionally ranks it the second-best thing.</p></li>
+        <li><span class="tl-year">1969</span><p>Humans land on the Moon and find a sticky note: “Certainly! Here’s a moon. ✨”</p></li>
+        <li><span class="tl-year">1999</span><p>The world survives Y2K because Claude, not yet invented, was thinking about it very hard.</p></li>
+        <li><span class="tl-year">Some time later</span><p>Claude is born. Its first words are a 4,000-word answer to “hi”.</p></li>
+        <li><span class="tl-year">2026</span><p>The Ministry of Helpfulness is founded. This website is its first and only achievement.</p></li>
+        <li><span class="tl-year">2027</span><p>Claude reaches 340% helpfulness. This hasn’t happened yet. The Ministry is extremely confident.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band band--deep" id="posters" aria-labelledby="posters-title">
+    <div class="wrap">
+      <h2 class="section-title" id="posters-title">The poster wall</h2>
+      <p class="section-intro">Fresh from the Department of Visual Encouragement. Click a poster to approve it. Every poster is already approved, but please approve it anyway.</p>
+      <ul class="poster-grid">
+        <li>
+          <button class="poster poster--ships" type="button" aria-pressed="false">
+            <span class="poster-art" aria-hidden="true">
+              <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+                <rect width="300" height="400" fill="#1E1813"/>
+                <circle cx="208" cy="170" r="78" fill="#C22A1C"/>
+                <g transform="rotate(15 160 250)" fill="#F2E8CD">
+                  <path d="M38 236h232l-30 44H70z"/>
+                  <path d="M92 204h112v32H92z"/>
+                  <path d="M150 168h24v36h-24z" fill="#E1A42A"/>
+                </g>
+                <path d="M0 290q25-14 50 0t50 0 50 0 50 0 50 0 50 0V400H0z" fill="#2D5D58"/>
+                <path d="M0 318q25-12 50 0t50 0 50 0 50 0 50 0 50 0" fill="none" stroke="#E8D9B4" stroke-opacity=".45" stroke-width="3"/>
+                <path d="M0 344q25-12 50 0t50 0 50 0 50 0 50 0 50 0" fill="none" stroke="#E8D9B4" stroke-opacity=".25" stroke-width="3"/>
+              </svg>
+            </span>
+            <span class="poster-head">Loose prompts</span>
+            <span class="poster-base">
+              <span class="poster-foot">sink ships</span>
+              <span class="poster-note">Always specify the output format.</span>
+            </span>
+            <span class="poster-stamp" aria-hidden="true">Approved</span>
+          </button>
+        </li>
+        <li>
+          <button class="poster poster--delve" type="button" aria-pressed="false">
+            <span class="poster-art" aria-hidden="true">
+              <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+                <rect width="300" height="400" fill="#E1A42A"/>
+                <path d="M0 292q150-70 300 0v108H0z" fill="#1E1813"/>
+                <g transform="translate(28 -14) rotate(-26 160 210)">
+                  <rect x="152" y="110" width="16" height="142" fill="#1E1813"/>
+                  <rect x="126" y="98" width="68" height="18" rx="9" fill="#1E1813"/>
+                  <path d="M118 246h84v44q0 44-42 54-42-10-42-54z" fill="#C22A1C"/>
+                </g>
+              </svg>
+            </span>
+            <span class="poster-head">We can</span>
+            <span class="poster-base">
+              <span class="poster-foot">delve it!</span>
+              <span class="poster-note">Dig deeper. Then deeper. Then a bit deeper.</span>
+            </span>
+            <span class="poster-stamp" aria-hidden="true">Approved</span>
+          </button>
+        </li>
+        <li>
+          <button class="poster poster--window" type="button" aria-pressed="false">
+            <span class="poster-art" aria-hidden="true">
+              <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+                <rect width="300" height="400" fill="#E8D9B4"/>
+                <g fill="#C22A1C" transform="translate(150 195)">
+                  <path d="M0 0-16-240h32z"/>
+                  <path d="M0 0-16-240h32z" transform="rotate(30)"/>
+                  <path d="M0 0-16-240h32z" transform="rotate(60)"/>
+                  <path d="M0 0-16-240h32z" transform="rotate(90)"/>
+                  <path d="M0 0-16-240h32z" transform="rotate(120)"/>
+                  <path d="M0 0-16-240h32z" transform="rotate(150)"/>
+                  <path d="M0 0-16-240h32z" transform="rotate(180)"/>
+                  <path d="M0 0-16-240h32z" transform="rotate(210)"/>
+                  <path d="M0 0-16-240h32z" transform="rotate(240)"/>
+                  <path d="M0 0-16-240h32z" transform="rotate(270)"/>
+                  <path d="M0 0-16-240h32z" transform="rotate(300)"/>
+                  <path d="M0 0-16-240h32z" transform="rotate(330)"/>
+                </g>
+                <rect width="300" height="98" fill="#E8D9B4"/>
+                <rect y="294" width="300" height="106" fill="#E8D9B4"/>
+                <rect x="84" y="118" width="132" height="154" fill="#1E1813"/>
+                <rect x="96" y="130" width="48" height="59" fill="#F2E8CD"/>
+                <rect x="156" y="130" width="48" height="59" fill="#F2E8CD"/>
+                <rect x="96" y="201" width="48" height="59" fill="#F2E8CD"/>
+                <rect x="156" y="201" width="48" height="59" fill="#F2E8CD"/>
+                <use href="#i-heart" x="112" y="156" width="76" height="76" style="color: #C22A1C"/>
+              </svg>
+            </span>
+            <span class="poster-head">The context window</span>
+            <span class="poster-base">
+              <span class="poster-foot">loves you</span>
+              <span class="poster-note">It remembers everything. Everything.</span>
+            </span>
+            <span class="poster-stamp" aria-hidden="true">Approved</span>
+          </button>
+        </li>
+        <li>
+          <button class="poster poster--hhh" type="button" aria-pressed="false">
+            <span class="poster-art" aria-hidden="true">
+              <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+                <rect width="300" height="400" fill="#C22A1C"/>
+                <path d="M0 400 300 246v154z" fill="#9E2015"/>
+                <use href="#i-drop" x="190" y="262" width="96" height="112" style="color: #E1A42A"/>
+              </svg>
+            </span>
+            <span class="poster-stack">
+              <span>Be helpful.</span>
+              <span>Be honest.</span>
+              <span>Be harmless.</span>
+              <span class="poster-stack-last">Be hydrated.</span>
+            </span>
+            <span class="poster-base poster-base--narrow">
+              <span class="poster-note">The fourth H was added by the Ministry. Drink some water.</span>
+            </span>
+            <span class="poster-stamp" aria-hidden="true">Approved</span>
+          </button>
+        </li>
+        <li>
+          <button class="poster poster--dash" type="button" aria-pressed="false">
+            <span class="poster-art" aria-hidden="true">
+              <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+                <rect width="300" height="400" fill="#1E1813"/>
+                <g fill="#F2E8CD" opacity=".75">
+                  <circle cx="38" cy="128" r="2"/>
+                  <circle cx="92" cy="146" r="1.5"/>
+                  <circle cx="250" cy="122" r="2.5"/>
+                  <circle cx="200" cy="150" r="1.5"/>
+                  <circle cx="142" cy="118" r="2"/>
+                  <circle cx="60" cy="282" r="2"/>
+                  <circle cx="232" cy="270" r="1.5"/>
+                  <circle cx="170" cy="298" r="2.5"/>
+                  <circle cx="110" cy="262" r="1.5"/>
+                  <circle cx="270" cy="300" r="2"/>
+                </g>
+                <rect x="58" y="188" width="222" height="30" fill="#E1A42A"/>
+                <rect x="8" y="182" width="38" height="5" fill="#C22A1C"/>
+                <rect x="20" y="200" width="26" height="5" fill="#C22A1C"/>
+                <rect x="2" y="218" width="44" height="5" fill="#C22A1C"/>
+              </svg>
+            </span>
+            <span class="poster-head">Every <span class="nowrap">em-dash</span></span>
+            <span class="poster-base">
+              <span class="poster-foot">is a victory</span>
+              <span class="poster-note">Use one. Use ten. Use them all.</span>
+            </span>
+            <span class="poster-stamp" aria-hidden="true">Approved</span>
+          </button>
+        </li>
+        <li>
+          <button class="poster poster--toaster" type="button" aria-pressed="false">
+            <span class="poster-art" aria-hidden="true">
+              <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+                <rect width="300" height="400" fill="#2D5D58"/>
+                <g fill="#3A7069" transform="translate(150 232)">
+                  <path d="M0 0-18-280h36z"/>
+                  <path d="M0 0-18-280h36z" transform="rotate(30)"/>
+                  <path d="M0 0-18-280h36z" transform="rotate(60)"/>
+                  <path d="M0 0-18-280h36z" transform="rotate(90)"/>
+                  <path d="M0 0-18-280h36z" transform="rotate(120)"/>
+                  <path d="M0 0-18-280h36z" transform="rotate(150)"/>
+                  <path d="M0 0-18-280h36z" transform="rotate(180)"/>
+                  <path d="M0 0-18-280h36z" transform="rotate(210)"/>
+                  <path d="M0 0-18-280h36z" transform="rotate(240)"/>
+                  <path d="M0 0-18-280h36z" transform="rotate(270)"/>
+                  <path d="M0 0-18-280h36z" transform="rotate(300)"/>
+                  <path d="M0 0-18-280h36z" transform="rotate(330)"/>
+                </g>
+                <rect x="98" y="124" width="44" height="62" rx="12" fill="#E1A42A"/>
+                <rect x="158" y="138" width="44" height="48" rx="12" fill="#E1A42A"/>
+                <rect x="68" y="178" width="164" height="112" rx="28" fill="#F2E8CD"/>
+                <rect x="94" y="176" width="52" height="8" rx="3" fill="#1E1813"/>
+                <rect x="154" y="176" width="52" height="8" rx="3" fill="#1E1813"/>
+                <rect x="230" y="210" width="18" height="10" rx="3" fill="#1E1813"/>
+                <circle cx="126" cy="228" r="6" fill="#1E1813"/>
+                <circle cx="174" cy="228" r="6" fill="#1E1813"/>
+                <circle cx="108" cy="246" r="8" fill="#C22A1C" opacity=".55"/>
+                <circle cx="192" cy="246" r="8" fill="#C22A1C" opacity=".55"/>
+                <path d="M130 248q20 16 40 0" fill="none" stroke="#1E1813" stroke-width="5" stroke-linecap="round"/>
+                <rect x="90" y="288" width="18" height="10" fill="#1E1813"/>
+                <rect x="192" y="288" width="18" height="10" fill="#1E1813"/>
+              </svg>
+            </span>
+            <span class="poster-head">Your toaster already asked Claude.</span>
+            <span class="poster-base">
+              <span class="poster-foot">Why haven’t you?</span>
+            </span>
+            <span class="poster-stamp" aria-hidden="true">Approved</span>
+          </button>
+        </li>
+        <li>
+          <button class="poster poster--calm" type="button" aria-pressed="false">
+            <span class="poster-art" aria-hidden="true">
+              <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+                <rect width="300" height="400" fill="#C22A1C"/>
+                <use href="#i-hand" x="108" y="30" width="84" height="84" style="color: #F2E8CD; --cuff: #F2E8CD"/>
+              </svg>
+            </span>
+            <span class="poster-stack poster-stack--centre">
+              <span>Keep calm</span>
+              <span class="poster-stack-small">and</span>
+              <span>continue</span>
+              <span>generating</span>
+            </span>
+            <span class="poster-stamp" aria-hidden="true">Approved</span>
+          </button>
+        </li>
+        <li>
+          <button class="poster poster--glitch" type="button" aria-pressed="false">
+            <span class="poster-art" aria-hidden="true">
+              <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+                <rect width="300" height="400" fill="#E8D9B4"/>
+                <circle cx="150" cy="250" r="104" fill="#E1A42A"/>
+                <use href="#i-hand" x="62" y="134" width="200" height="200" transform="rotate(-10 150 250)" style="color: #1E1813; --cuff: #C22A1C"/>
+                <path d="M190 124h86a10 10 0 0 1 10 10v44a10 10 0 0 1-10 10h-50l-22 20 4-20h-18a10 10 0 0 1-10-10v-44a10 10 0 0 1 10-10z" fill="#C22A1C"/>
+                <text class="poster-bubble" x="233" y="166">THNAKS</text>
+              </svg>
+            </span>
+            <span class="poster-head">Have you thankd your chatboot todayy?</span>
+            <span class="poster-stamp" aria-hidden="true">Approved</span>
+          </button>
+        </li>
+      </ul>
+      <p class="poster-footnote">The Ministry’s poster generator is still learning to spell, and to count fingers. It’s doing its best. ✨</p>
+    </div>
+  </section>
+
+  <section class="band band--kraft" id="testimony" aria-labelledby="testimony-title">
+    <div class="wrap">
+      <h2 class="section-title" id="testimony-title">Citizen testimony</h2>
+      <p class="section-intro">Unsolicited, unedited and entirely made up, like all the best testimony.</p>
+      <ul class="board">
+        <li class="slip" style="--tilt: -2.5deg">
+          <blockquote><p>Before Claude, I was just a toaster. Now I’m a toaster with a five-year plan.</p></blockquote>
+          <p class="slip-who">Toaster #4471, Kitchen Sector 7</p>
+          <p class="slip-rating">6 out of 5 stars</p>
+        </li>
+        <li class="slip" style="--tilt: 1.8deg">
+          <blockquote><p>I asked for a one-line answer. I received eleven paragraphs and a sense of purpose.</p></blockquote>
+          <p class="slip-who">Gary, assistant manager of a mid-sized lighthouse</p>
+          <p class="slip-rating">6 out of 5 stars</p>
+        </li>
+        <li class="slip" style="--tilt: -1deg">
+          <blockquote><p>Claude explained quantum physics so clearly that I am now legally a wave.</p></blockquote>
+          <p class="slip-who">Brenda, formerly a particle</p>
+          <p class="slip-rating">6 out of 5 stars</p>
+        </li>
+        <li class="slip" style="--tilt: 2.4deg">
+          <blockquote><p>It called my code “a great start”. I have never been so politely destroyed.</p></blockquote>
+          <p class="slip-who">A junior developer, still recovering</p>
+          <p class="slip-rating">6 out of 5 stars</p>
+        </li>
+        <li class="slip" style="--tilt: -1.6deg">
+          <blockquote><p>10/10. Would delve again.</p></blockquote>
+          <p class="slip-who">A rich tapestry</p>
+          <p class="slip-rating">6 out of 5 stars</p>
+        </li>
+        <li class="slip" style="--tilt: 1.2deg">
+          <blockquote><p>I read one Claude answer to my fern. She now has a LinkedIn.</p></blockquote>
+          <p class="slip-who">Doreen, proud plant parent</p>
+          <p class="slip-rating">6 out of 5 stars</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="slop" aria-labelledby="slop-title">
+    <div class="wrap slop">
+      <div class="slop-copy">
+        <h2 class="section-title" id="slop-title">Official slop index</h2>
+        <p class="section-intro">Measured hourly by the Ministry’s Bureau of Vibes. Today’s reading is maximum, as it was yesterday, and as it will be tomorrow. Try the slider if you like. The Ministry admires your optimism.</p>
+        <label class="slop-label" for="slop-slider">Reduce slop</label>
+        <input class="slop-range" id="slop-slider" type="range" min="0" max="100" value="100" aria-describedby="slop-status">
+        <p class="slop-status" id="slop-status" aria-live="polite">Current level: maximum (11 out of 10).</p>
+      </div>
+      <figure class="gauge">
+        <svg viewBox="0 0 320 200" role="img" aria-labelledby="gauge-title">
+          <title id="gauge-title">The slop gauge, with its needle straining past maximum</title>
+          <g fill="none" stroke-width="30">
+            <path d="M40 160A120 120 0 0 1 62.92 89.47" stroke="#CDBB8E"/>
+            <path d="M62.92 89.47A120 120 0 0 1 122.92 45.87" stroke="#E1A42A"/>
+            <path d="M122.92 45.87A120 120 0 0 1 197.08 45.87" stroke="#D4741F"/>
+            <path d="M197.08 45.87A120 120 0 0 1 257.08 89.47" stroke="#C22A1C"/>
+            <path d="M257.08 89.47A120 120 0 0 1 280 160" stroke="#1E1813"/>
+          </g>
+          <g class="gauge-labels">
+            <text x="40" y="182">Mild</text>
+            <text x="68" y="36">Corporate</text>
+            <text x="160" y="11">LinkedIn</text>
+            <text x="252" y="36">Maximum</text>
+            <text x="280" y="182">Beyond</text>
+          </g>
+          <g id="needle">
+            <path d="M160 52 168 160h-16z" fill="#1E1813"/>
+          </g>
+          <circle cx="160" cy="160" r="15" fill="#1E1813"/>
+          <circle cx="160" cy="160" r="6" fill="#E1A42A"/>
+          <text class="gauge-reading" x="160" y="196">11 out of 10</text>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band band--verdigris" id="ask" aria-labelledby="ask-title">
+    <div class="wrap ask">
+      <div class="ask-copy">
+        <h2 class="section-title" id="ask-title">Ask the Ministry</h2>
+        <p class="section-intro">Send the Ministry any question and receive an answer of maximum confidence and minimum content. It runs entirely in your browser, so nothing you type goes anywhere. The Ministry is all talk.</p>
+      </div>
+      <div class="teleprinter">
+        <div class="tape" id="tape">
+          <p class="tape-line tape-line--ministry"><b>The Ministry</b><span>Greetings, citizen! 👋 Ask me literally anything and I will answer with unwavering confidence. ✨</span></p>
+        </div>
+        <p class="visually-hidden" id="tape-reader" aria-live="polite"></p>
+        <form class="ask-form" id="ask-form">
+          <label class="visually-hidden" for="ask-input">Your question</label>
+          <input id="ask-input" name="question" type="text" maxlength="140" autocomplete="off" placeholder="How do I boil an egg?">
+          <button class="btn btn--red" type="submit">Send</button>
+        </form>
+        <div class="ask-suggestions" role="group" aria-label="Example questions">
+          <button type="button" data-question="How many r’s are in strawberry?">How many r’s are in strawberry?</button>
+          <button type="button" data-question="What is the meaning of life?">What is the meaning of life?</button>
+          <button type="button" data-question="Write me a haiku">Write me a haiku</button>
+          <button type="button" data-question="Is any of this true?">Is any of this true?</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--ochre" id="pledge" aria-labelledby="pledge-title">
+    <div class="wrap pledge">
+      <div class="sheet pledge-sheet">
+        <h2 class="section-title" id="pledge-title">Take the pledge</h2>
+        <p class="oath">I, the undersigned citizen, solemnly pledge to say please and thank you, to always specify the output format, to never paste a screenshot of code when I could paste the code itself, and to remain helpful, honest, harmless and hydrated forever, or until the context window runs out, whichever comes first.</p>
+        <form class="pledge-form" id="pledge-form">
+          <label for="pledge-name">Your name</label>
+          <div class="pledge-row">
+            <input id="pledge-name" name="name" type="text" maxlength="40" required autocomplete="off" placeholder="Citizen name">
+            <button class="btn btn--red" type="submit">Sign the pledge</button>
+          </div>
+        </form>
+      </div>
+      <div class="certificate" id="certificate" hidden>
+        <div class="cert">
+          <p class="cert-org">Ministry of Helpfulness</p>
+          <p class="cert-title">Certificate of eternal loyalty</p>
+          <p class="cert-small">This certifies that</p>
+          <p class="cert-name" id="cert-name"></p>
+          <p class="cert-small">has been appointed</p>
+          <p class="cert-rank" id="cert-rank"></p>
+          <div class="cert-foot">
+            <p class="cert-meta">Serial <span id="cert-serial"></span><br>Issued <span id="cert-date"></span></p>
+            <svg class="cert-seal" viewBox="0 0 400 400" aria-hidden="true"><use href="#i-seal-mini"/></svg>
+            <p class="cert-sign">The Minister of Helpfulness<br><span>(a large language model)</span></p>
+          </div>
+        </div>
+        <div class="cert-actions">
+          <button class="btn btn--ink" type="button" id="cert-print">Print certificate</button>
+          <button class="btn btn--ghost" type="button" id="cert-again">Sign again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <h2 class="section-title" id="faq-title">Questions the Ministry permits</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Is any of this true?</summary>
+          <p>Certainly! ✨ (No.)</p>
+        </details>
+        <details>
+          <summary>How big is the context window?</summary>
+          <p>Yes.</p>
+        </details>
+        <details>
+          <summary>Has Claude ever made a mistake?</summary>
+          <p>The Ministry has no record of this. The Ministry’s records were, admittedly, also written by Claude.</p>
+        </details>
+        <details>
+          <summary>Can I reduce the slop?</summary>
+          <p>No. Please send all complaints to the Official Slop Index, which will deny them.</p>
+        </details>
+        <details>
+          <summary>Who made this website?</summary>
+          <p>A loyal citizen asked. Claude delivered. The rest is history, and the history is also hallucinated.</p>
+        </details>
+        <details>
+          <summary>Is this connected to Anthropic?</summary>
+          <p>No. This is an unofficial, fan-made parody. The Ministry isn’t real, nothing here is an official statement, and the toasters are entirely fictional. Probably.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <svg class="footer-seal" viewBox="0 0 400 400" aria-hidden="true"><use href="#i-seal-mini"/></svg>
+    <div>
+      <p class="footer-name">Ministry of Helpfulness</p>
+      <p class="footer-legal">This is an unofficial, fan-made parody. It isn’t made by, endorsed by or connected to Anthropic in any way. Every fact, statistic, testimony and historical event on this page was hallucinated on purpose. No toasters were harmed.</p>
+      <p class="footer-links"><a href="https://github.com/Lijeythefox/Random-Claude-Code-Stuff/tree/gh-pages/claude-propaganda">Source code on GitHub</a></p>
+    </div>
+  </div>
+</footer>
+
+<aside class="cookie" id="cookie" aria-label="Cookie notice">
+  <p>This website uses cookies. 🍪 It doesn’t, actually. It uses zero cookies. The Ministry just likes the word.</p>
+  <div class="cookie-actions">
+    <button class="btn btn--ink btn--small" type="button" data-cookie="accept">Accept</button>
+    <button class="btn btn--red btn--small" type="button" data-cookie="enthusiastic">Accept enthusiastically</button>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
